@@ -1,6 +1,6 @@
 # Librescoot Rider's Manual
 
-Illustrated A5 rider's manual for the unu Scooter Pro running **Librescoot** (Stable 1.4.3 / Installer 1.4.10), built from HTML and SVG sources via GitHub Actions.
+Illustrated A5 rider's manual for the unu Scooter Pro running **Librescoot** (Stable 1.4.4 / Installer 1.4.10), built from HTML and SVG sources via GitHub Actions.
 
 PDFs are built automatically in CI and published on GitHub Releases rather than committed as binaries in Git.
 
@@ -17,7 +17,7 @@ PDFs are built automatically in CI and published on GitHub Releases rather than 
 - `source/svg/` and `source/icons/`: shared language-neutral vector drawings, QR codes, and icons.
 - `source/<lang>/`: language configuration (`lang.json`), chapter HTML files (`chapters/`), sample booklet (`sample.html`), and localized diagram SVGs (`svg/`).
 - `inputs/`: self-contained build inputs (fonts, screenshots, icons, release manifests).
-- `docs/`: source verification notes ([1.4.3 changelog/audit](docs/AENDERUNGEN-1.4.3.md), [baseline audit](docs/QUELLENPRUEFUNG.md)).
+- `docs/`: source verification notes ([1.4.4 changes](docs/AENDERUNGEN-1.4.4.md), [1.4.3 changelog/audit](docs/AENDERUNGEN-1.4.3.md), [baseline audit](docs/QUELLENPRUEFUNG.md)).
 - `.github/workflows/build.yml`: builds all languages with `--strict`, uploads artifacts, and publishes release PDFs on tags.
 
 ## Building locally
@@ -32,7 +32,7 @@ Requirements:
 Build all languages and run strict checks:
 
 ```sh
-python3 source/build.py --lang all --strict --version 1.4.3
+python3 source/build.py --lang all --strict --version 1.4.4
 ```
 
 Build a single language or target:
